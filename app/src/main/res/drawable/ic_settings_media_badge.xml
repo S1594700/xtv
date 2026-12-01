@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 奖章圆环 -->
+    <path
+        android:fillColor="#FF1F1F1F"
+        android:fillType="evenOdd"
+        android:pathData="M6.5,7.5 a5.5,5.5 0 1,1 11,0 a5.5,5.5 0 1,1 -11,0 Z M8.5,7.5 a3.5,3.5 0 1,1 7,0 a3.5,3.5 0 1,1 -7,0 Z" />
+    <!-- 缎带 -->
+    <path
+        android:fillColor="#FF1F1F1F"
+        android:pathData="M9,12.5 L15,12.5 L16.6,21.5 L12,19.2 L7.4,21.5 Z" />
+</vector>
